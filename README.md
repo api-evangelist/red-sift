@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Red Sift is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Red Sift provides proactive security solutions that help organizations protect their digital presence and data from cyber threats. Their platform offers threat detection, incident response, and security automation tools, enabling safer internet experiences for enterprises and their customers. By leveraging real‑time intelligence and advanced analytics, Red Sift empowers security teams to identify and mitigate attacks quickly, reducing risk and operational overhead.
+
+**Areas:** Security · Cybersecurity · ThreatDetection · IncidentResponse · Automation
+
+## Red Sift on APIs.io
+
+Everything profiled for Red Sift is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/red-sift/](https://apis.io/providers/red-sift/)** — or go straight to one of the APIs or properties below.
+
+### APIs (17)
+
+- [Red Sift Audit Logs API](https://apis.io/apis/red-sift/red-sift-audit-logs-api/) — List audit events for an account.
+- [Red Sift Bulk API](https://apis.io/apis/red-sift/red-sift-bulk-api/) — Check the status of bulk operations.
+- [Red Sift DMARC Aggregate Reporting API](https://apis.io/apis/red-sift/red-sift-dmarc-aggregate-reporting-api/) — Query BigQuery-backed DMARC aggregate report data.
+- [Red Sift DMARC Analyst API](https://apis.io/apis/red-sift/red-sift-dmarc-analyst-api/) — Raw per-record DMARC data for flexible pivot analysis.
+- [Red Sift DMARC Guardian API](https://apis.io/apis/red-sift/red-sift-dmarc-guardian-api/) — List and manage DMARC Guardian issues.
+- [Red Sift DNS History API](https://apis.io/apis/red-sift/red-sift-dns-history-api/) — Query historical DNS snapshots for a domain.
+- [Red Sift Domains API](https://apis.io/apis/red-sift/red-sift-domains-api/) — Add, list, retrieve, remove, and report on domains in the account.
+- [Red Sift Dynamic DKIM API](https://apis.io/apis/red-sift/red-sift-dynamic-dkim-api/) — Manage DKIM selectors via OnDMARC Dynamic DKIM.
+- [Red Sift Dynamic DMARC API](https://apis.io/apis/red-sift/red-sift-dynamic-dmarc-api/) — Configure DMARC policy via OnDMARC Dynamic DMARC.
+- [Red Sift Dynamic MTA-STS API](https://apis.io/apis/red-sift/red-sift-dynamic-mta-sts-api/) — Configure MTA-STS policy via OnDMARC Dynamic MTA-STS.
+- [Red Sift Dynamic Services API](https://apis.io/apis/red-sift/red-sift-dynamic-services-api/) — Manage OnDMARC-hosted Dynamic SPF, DKIM, BIMI, DMARC, and MTA-STS services.
+- [Red Sift Dynamic SPF API](https://apis.io/apis/red-sift/red-sift-dynamic-spf-api/) — Configure and manage OnDMARC Dynamic SPF for a domain.
+- [Red Sift Email Sources API](https://apis.io/apis/red-sift/red-sift-email-sources-api/) — Classify and manage sending sources for a domain.
+- [Red Sift Investigate API](https://apis.io/apis/red-sift/red-sift-investigate-api/) — List and retrieve email investigations from the account inbox.
+- [Red Sift Tags API](https://apis.io/apis/red-sift/red-sift-tags-api/) — Add, list, and remove tags on domains.
+- [Red Sift TLS Reports API](https://apis.io/apis/red-sift/red-sift-tls-reports-api/) — Report on SMTP TLS sessions and failures.
+- [Red Sift Tools API](https://apis.io/apis/red-sift/red-sift-tools-api/) — Analyze DNS and email authentication for a domain.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Red Sift Agentic Access](https://apis.io/agentic-access/red-sift/red-sift-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PivotColumnNode](https://apis.io/schemas/red-sift/red-sift-pivot-column-node/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Red Sift Context](https://apis.io/jsonld/red-sift/red-sift-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Red Sift API Rules](https://apis.io/rules/red-sift/red-sift-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Red Sift Authentication](https://apis.io/security/red-sift/red-sift-authentication/)
+- [Red Sift Domain Security](https://apis.io/security/red-sift/red-sift-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Red Sift Plans Pricing](https://apis.io/plans/red-sift/red-sift-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://redsift.com/)
+- [Documentation](https://docs.redsift.com/)
+- [Getting started](https://docs.redsift.com/ondmarc/guides/getting-started/)
+- [Pricing](https://redsift.com/pulse-platform/ondmarc/pricing)
+- [Blog](https://redsift.com/blog)
+- [Terms of service](https://redsift.com/legal/terms)
+- [Privacy policy](https://redsift.com/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 54.1** — developing · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 61.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/red-sift/](https://apis.io/providers/red-sift/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Red Sift: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/red-sift/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
